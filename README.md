@@ -1,5 +1,9 @@
 # DATASCI507-Final-Project
-Final Project repository. This is the code for my final project on the association between foreshock transient diversity and upstream solar wind parameters. This is a pipeline for the processing, clustering, and regression analysis. 
+Final Project repository. This is the code for my final project on the association between foreshock transient diversity and upstream solar wind parameters. This is a pipeline for the processing, clustering, and regression analysis. You can download the data I used from
+
+OMNI HuggingFace: https://huggingface.co/datasets/juliensimon/omni-solar-wind-parameters
+
+FT data: https://zenodo.org/records/21128046
 
 
 Abstract:  present the unsupervised clustering of upstream
