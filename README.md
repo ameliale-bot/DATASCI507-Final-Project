@@ -1,5 +1,7 @@
 # DATASCI507-Final-Project
-Final Project repository 
+Final Project repository. This is the code for my final project on the association between foreshock transient diversity and upstream solar wind parameters. This is a pipeline for the processing, clustering, and regression analysis. 
+
+
 Abstract:  present the unsupervised clustering of upstream
 solar wind regimes (Simon) and an unlabeled list of foreshock
 transients (Tao 2026), and the statistical associa- tions between
